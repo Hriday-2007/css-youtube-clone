@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header, footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .container {
+      flex: 1;
+      display: flex;
+    }
+
+    main {
+      flex: 3; /* takes more space */
+      padding: 1rem;
+      background: #f4f4f4;
+    }
+
+    aside {
+      flex: 1; /* takes less space */
+      padding: 1rem;
+      background: #ddd;
+    }
+
+    footer {
+      margin-top: auto; /* sticks footer to bottom */
+    }
+  </style>
+</head>
+<body>
+  <header>Header</header>
+
+  <div class="container">
+    <main>Main Content</main>
+    <aside>Sidebar</aside>
+  </div>
+
+  <footer>Footer</footer>
+</body>
+</html>
